@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Simplifier"
+  short_description: "根据项目规则和语言惯例精炼最近修改的代码并保持行为不变"
+  default_prompt: "使用 $code-simplifier 简化最近修改的代码，同时保持行为不变并遵循检测到的语言规范。"
